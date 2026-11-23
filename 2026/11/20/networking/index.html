@@ -29,7 +29,7 @@
 <meta property="og:description" content="因为各种原因，需要异地组网。我给出了自己的方案。">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2026-11-20T08:41:08.000Z">
-<meta property="article:modified_time" content="2026-11-20T08:41:08.000Z">
+<meta property="article:modified_time" content="2026-11-23T03:20:08.000Z">
 <meta property="article:author" content="jiangKerman">
 <meta property="article:tag" content="网络，技术">
 <meta name="twitter:card" content="summary">
@@ -127,7 +127,7 @@
       <div class="sidebar-panel-container">
         <!--noindex-->
         <div class="post-toc-wrap sidebar-panel">
-            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%8E%9F%E5%9B%A0"><span class="nav-number">1.</span> <span class="nav-text">原因</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E8%A7%A3%E5%86%B3%E8%BF%87%E7%A8%8B"><span class="nav-number">2.</span> <span class="nav-text">解决过程</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%9C%AC%E7%A7%91%E6%97%B6"><span class="nav-number">2.1.</span> <span class="nav-text">本科时</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E8%AF%BB%E7%A0%94"><span class="nav-number">2.2.</span> <span class="nav-text">读研</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%8A%E7%8F%AD"><span class="nav-number">2.3.</span> <span class="nav-text">上班</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%90%8E%E6%9D%A5"><span class="nav-number">2.4.</span> <span class="nav-text">后来</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E8%AF%BB%E5%8D%9A%E5%90%8E"><span class="nav-number">2.5.</span> <span class="nav-text">读博后</span></a></li></ol></li></ol></div>
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%8E%9F%E5%9B%A0"><span class="nav-number">1.</span> <span class="nav-text">原因</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E8%A7%A3%E5%86%B3%E8%BF%87%E7%A8%8B"><span class="nav-number">2.</span> <span class="nav-text">解决过程</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%9C%AC%E7%A7%91%E6%97%B6"><span class="nav-number">2.1.</span> <span class="nav-text">本科时</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E8%AF%BB%E7%A0%94"><span class="nav-number">2.2.</span> <span class="nav-text">读研</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%8A%E7%8F%AD"><span class="nav-number">2.3.</span> <span class="nav-text">上班</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%90%8E%E6%9D%A5"><span class="nav-number">2.4.</span> <span class="nav-text">后来</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E8%AF%BB%E5%8D%9A%E5%90%8E"><span class="nav-number">2.5.</span> <span class="nav-text">读博后</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%B3%A8%E6%84%8F%E6%95%85%E9%9A%9C%E5%86%97%E4%BD%99"><span class="nav-number">2.6.</span> <span class="nav-text">注意故障冗余</span></a></li></ol></li></ol></div>
         </div>
         <!--/noindex-->
 
@@ -205,6 +205,13 @@
 
       <time title="创建时间：2026-11-20 16:41:08" itemprop="dateCreated datePublished" datetime="2026-11-20T16:41:08+08:00">2026-11-20</time>
     </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-11-23 11:20:08" itemprop="dateModified" datetime="2026-11-23T11:20:08+08:00">2026-11-23</time>
+    </span>
 
   
 </div>
@@ -226,10 +233,10 @@
 </ol>
 <h1 id="解决过程"><a href="#解决过程" class="headerlink" title="解决过程"></a>解决过程</h1><h2 id="本科时"><a href="#本科时" class="headerlink" title="本科时"></a>本科时</h2><p>是我从班长那儿得知了，有frp这个东西。当时没有组网的概念，想着自己只是要访问资源的话，每个应用的端口都暴露出来，不就ok了？就这样一直用了很久，很久。</p>
 <h2 id="读研"><a href="#读研" class="headerlink" title="读研"></a>读研</h2><p>用上了softetherVPN（其实主要目的是把实验室电脑的网络共享出来，起到了网关的作用）</p>
-<p>该死啊，一开始用VPN，用法就用错了。</p>
+<p>该死啊，一开始用VPN，用法就用错了。(当网关出口而非真正的组网)</p>
 <h2 id="上班"><a href="#上班" class="headerlink" title="上班"></a>上班</h2><p>开始尝试远程连接摸鱼了。<br>本意想的是串流，方便在工位上打游戏。<br>尝试用moonlight + sunshine，但是sunshine要的端口太多了，用frp暴露就不太靠谱了。<br>于是有一段时间开始使用sofetherVPN，好耶！真的能用了。<br>这应该是我第一次长时间，正确用法使用VPN。</p>
 <h2 id="后来"><a href="#后来" class="headerlink" title="后来"></a>后来</h2><p>在keshane的点拨下，开始使用easytier。<br>其实也是一个组网的方式，只不过easytier组网后，内部设备p2p成功的概率更大（家里宽带的ipv6终于有用了）<br>美中不足的是，自己的中转节点是阿里云99计划的服务器，只有3M带宽。<br>就这样，用到了我离职。</p>
-<h2 id="读博后"><a href="#读博后" class="headerlink" title="读博后"></a>读博后</h2><p>实验室不让实名挂梯子。<br>虽然我100%确信，学校永远没办法实锤我访问了什么。毕竟我跟某个境外的服务器节点保持长时间通信，能说明什么呢？<br>但是学校不跟你说这说那的。<br>所以还是把电脑搬回家。</p>
+<h2 id="读博后"><a href="#读博后" class="headerlink" title="读博后"></a>读博后</h2><p>实验室不让实名挂梯子。<br>虽然我100%自信，学校永远没办法实锤我访问了什么。毕竟我跟某个境外的服务器节点保持长时间通信，能说明什么呢？<br>但是学校不跟你说这说那的。<br>所以还是把电脑搬回家。</p>
 <p>3M的阿里云作为中转兜底，配合easytier能解决绝大部分的问题。但是特殊情况下，我需要有大流量传输，如果没有p2p就很难受了。</p>
 <p>于是最后我的选择是，找一家frp服务提供厂商，把家里电脑的easytier监听端口暴露出来。</p>
 <p>好耶，现在我组网成功，同时拥有了高速中转通道。</p>
@@ -239,6 +246,8 @@
 <p>问得好，easytier提供子网代理功能。我有A（家里）和B（实验室）两个设备，某网络只有B能访问。那么我在B上配置一个子网代理，那么A也可以直接连通这个ip。<br>具体配置方法官网文档有。</p>
 <p>其实还有一些问题。比如A的WSL环境，是访问不到B配置的子网代理的，因为A环境并没有加入easytier网络。</p>
 <p>但是问题不大，总有骚操作可以让我在A宿主机上进行连接。</p>
+<h2 id="注意故障冗余"><a href="#注意故障冗余" class="headerlink" title="注意故障冗余"></a>注意故障冗余</h2><p>实测，别人的服务（52frp）用的阿里云峰值带宽200m轻量应用服务器，大流量跑了一阵子后，有可能整个服务器限速。<br>那我多开几个线路，不同服务器的frp服务，代理我同一台电脑的同一端口。<br>记得选按量付费的那种。<br>限速，限！我随你限！</p>
+<hr>
 <p>完事儿，告一段落</p>
 
     </div>
