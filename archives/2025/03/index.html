@@ -169,7 +169,7 @@
     <div class="post-content">
       <div class="collection-title">
         
-        <span class="collection-header">还行! 目前共计 33 篇日志。 继续努力。</span>
+        <span class="collection-header">还行! 目前共计 34 篇日志。 继续努力。</span>
       </div>
 
       
@@ -236,6 +236,17 @@
 <noscript>
   <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
 </noscript>
+<script>
+document.addEventListener('click', event => {
+  const link = event.target.closest('.post-toc a.nav-link[href^="#"]');
+  if (!link) return;
+
+  const heading = document.getElementById(decodeURIComponent(link.hash.slice(1)));
+  for (let details = heading?.closest('details'); details; details = details.parentElement.closest('details')) {
+    details.open = true;
+  }
+}, { capture: true });
+</script>
 
 </body>
 </html>

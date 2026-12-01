@@ -270,6 +270,9 @@
                 </a>
             </div>
             <div class="post-nav-item">
+                <a href="/2026/12/01/pause-factorio/" rel="next" title="暂停游玩异星工场">
+                  暂停游玩异星工场 <i class="fa fa-angle-right"></i>
+                </a>
             </div>
           </div>
     </footer>
@@ -331,6 +334,17 @@
 <noscript>
   <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
 </noscript>
+<script>
+document.addEventListener('click', event => {
+  const link = event.target.closest('.post-toc a.nav-link[href^="#"]');
+  if (!link) return;
+
+  const heading = document.getElementById(decodeURIComponent(link.hash.slice(1)));
+  for (let details = heading?.closest('details'); details; details = details.parentElement.closest('details')) {
+    details.open = true;
+  }
+}, { capture: true });
+</script>
 
 </body>
 </html>

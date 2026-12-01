@@ -169,13 +169,33 @@
     <div class="post-content">
       <div class="collection-title">
         
-        <span class="collection-header">还行! 目前共计 33 篇日志。 继续努力。</span>
+        <span class="collection-header">还行! 目前共计 34 篇日志。 继续努力。</span>
       </div>
 
       
     <div class="collection-year">
-      <span class="collection-header">2026<span class="collection-year-count">7</span></span>
+      <span class="collection-header">2026<span class="collection-year-count">8</span></span>
     </div>
+
+  <article itemscope itemtype="http://schema.org/Article">
+    <header class="post-header">
+      <div class="post-meta-container">
+        <time itemprop="dateCreated"
+              datetime="2026-12-01T09:48:44+08:00"
+              content="2026-12-01">
+          12-01
+        </time>
+      </div>
+
+      <div class="post-title">
+          <a class="post-title-link" href="/2026/12/01/pause-factorio/" itemprop="url">
+            <span itemprop="name">暂停游玩异星工场</span>
+          </a>
+      </div>
+
+      
+    </header>
+  </article>
 
   <article itemscope itemtype="http://schema.org/Article">
     <header class="post-header">
@@ -891,6 +911,17 @@
 <noscript>
   <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
 </noscript>
+<script>
+document.addEventListener('click', event => {
+  const link = event.target.closest('.post-toc a.nav-link[href^="#"]');
+  if (!link) return;
+
+  const heading = document.getElementById(decodeURIComponent(link.hash.slice(1)));
+  for (let details = heading?.closest('details'); details; details = details.parentElement.closest('details')) {
+    details.open = true;
+  }
+}, { capture: true });
+</script>
 
 </body>
 </html>
